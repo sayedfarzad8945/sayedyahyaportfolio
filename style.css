@@ -1,15 +1,10 @@
-/* =====================================================================
-   PORTFOLIO — HTML + CSS ONLY (no JavaScript)
-   Palette: black base + one accent colour. Change --accent to rebrand.
-   ===================================================================== */
 
-/* ---------- 1. TOKENS ---------- */
 :root{
-  /* the only two colours you need to touch */
-  --accent:        #C8FF4D;      /* EDIT: your brand colour */
-  --accent-ink:    #0A0A0A;      /* text placed on top of accent */
+  
+  --accent:        #C8FF4D;     
+  --accent-ink:    #0A0A0A;     
 
-  /* dark (default) surface scale */
+
   --bg:            #050505;
   --bg-2:          #0C0C0C;
   --surface:       #111111;
@@ -20,11 +15,11 @@
   --ink-2:         #A8A8A8;
   --ink-3:         #6E6E6E;
 
-  /* type */
+
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
 
-  /* layout */
+ 
   --maxw: 1200px;
   --pad: 24px;
   --r-sm: 10px;
@@ -35,7 +30,7 @@
   --ease: cubic-bezier(.22,.61,.36,1);
 }
 
-/* ---------- 2. LIGHT THEME (navbar toggle, pure CSS) ---------- */
+
 body:has(#theme:checked){
   --bg:          #FFFFFF;
   --bg-2:        #F4F4F4;
@@ -48,7 +43,7 @@ body:has(#theme:checked){
   --ink-3:       #8A8A8A;
 }
 
-/* ---------- 3. RESET ---------- */
+
 *,*::before,*::after{box-sizing:border-box;}
 html{scroll-behavior:smooth;}
 body{
@@ -77,7 +72,7 @@ button,input,select,textarea{font:inherit;color:inherit;}
 .container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 var(--pad);}
 .section{padding:120px 0;border-top:1px solid var(--line);}
 
-/* ---------- 4. SHARED TYPE + BUTTONS ---------- */
+
 .eyebrow{
   display:inline-flex;align-items:center;gap:8px;
   font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;
@@ -110,15 +105,12 @@ button,input,select,textarea{font:inherit;color:inherit;}
   color:var(--accent);border-bottom:1px solid currentColor;padding-bottom:1px;
 }
 
-/* placeholder blocks where you drop real images */
+
 .ph-label{
   position:absolute;inset:0;display:grid;place-items:center;
   font-size:11px;letter-spacing:.22em;color:var(--ink-3);
 }
 
-/* =====================================================================
-   01 · NAVBAR   — floating pill, sticky (ref: keven)
-   ===================================================================== */
 .nav-wrap{position:sticky;top:0;z-index:100;padding:18px var(--pad);}
 .nav{
   max-width:var(--maxw);margin:0 auto;
@@ -168,7 +160,6 @@ button,input,select,textarea{font:inherit;color:inherit;}
 body:has(#theme:checked) .theme-ico.sun{opacity:0;transform:scale(.6);}
 body:has(#theme:checked) .theme-ico.moon{opacity:1;transform:none;}
 
-/* burger (mobile only) */
 .burger{
   display:none;width:38px;height:38px;flex:none;cursor:pointer;
   border:1px solid var(--line);border-radius:50%;
@@ -181,9 +172,6 @@ body:has(#theme:checked) .theme-ico.moon{opacity:1;transform:none;}
 body:has(#navtoggle:checked) .burger i:first-child{transform:translateY(3px) rotate(45deg);}
 body:has(#navtoggle:checked) .burger i:last-child{transform:translateY(-2.5px) rotate(-45deg);}
 
-/* =====================================================================
-   02 · HERO   (ref: portfon)
-   ===================================================================== */
 .hero{padding:60px 0 110px;}
 .hero-grid{
   display:grid;grid-template-columns:1fr auto 1fr;gap:40px;align-items:center;
@@ -250,9 +238,6 @@ body:has(#navtoggle:checked) .burger i:last-child{transform:translateY(-2.5px) r
 }
 .hero-actions{display:flex;gap:12px;justify-content:center;margin-top:34px;flex-wrap:wrap;}
 
-/* =====================================================================
-   03 · ABOUT   (ref: portfon)
-   ===================================================================== */
 .about-grid{
   display:grid;grid-template-columns:1.6fr .9fr;gap:60px;align-items:start;
 }
@@ -285,9 +270,6 @@ body:has(#navtoggle:checked) .burger i:last-child{transform:translateY(-2.5px) r
 }
 .pill-list li:hover{color:var(--accent);border-color:var(--accent);}
 
-/* =====================================================================
-   04 · SKILLS / WHAT I DO — marquee (ref: menoa)
-   ===================================================================== */
 .skills .section-title{margin-bottom:56px;}
 .marquee{
   overflow:hidden;padding:9px 0;
@@ -312,9 +294,6 @@ body:has(#navtoggle:checked) .burger i:last-child{transform:translateY(-2.5px) r
 }
 .skill-chip:hover{background:var(--accent);color:var(--accent-ink);border-color:transparent;}
 
-/* =====================================================================
-   05 · PROJECTS   (ref: pearl/work)
-   ===================================================================== */
 .kinetic{
   display:flex;flex-wrap:wrap;
   font-family:var(--serif);font-weight:400;
@@ -366,9 +345,6 @@ body:has(#navtoggle:checked) .burger i:last-child{transform:translateY(-2.5px) r
 }
 .work-card:hover .work-name{color:var(--accent);}
 
-/* =====================================================================
-   06 · EXPERIENCE / EDUCATION   (ref: designers-portfolio /resume)
-   ===================================================================== */
 .resume-intro{margin:22px 0 0;max-width:58ch;color:var(--ink-2);}
 .resume-block{
   display:grid;grid-template-columns:220px 1fr;gap:40px;
@@ -406,9 +382,6 @@ body:has(#navtoggle:checked) .burger i:last-child{transform:translateY(-2.5px) r
 .tool-col ul{display:grid;gap:8px;}
 .tool-col li{font-size:14px;color:var(--ink-2);}
 
-/* =====================================================================
-   07 · CONTACT   (ref: portfolioone)
-   ===================================================================== */
 .contact{background:var(--bg-2);}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;}
 .contact-big{
@@ -446,9 +419,6 @@ body:has(#navtoggle:checked) .burger i:last-child{transform:translateY(-2.5px) r
   outline:none;border-color:var(--accent);
 }
 
-/* =====================================================================
-   08 · FOOTER   (ref: portfolica)
-   ===================================================================== */
 .footer{padding:100px 0 34px;border-top:1px solid var(--line);}
 .footer-grid{display:grid;grid-template-columns:1fr 1fr 1.6fr;gap:50px;}
 .footer-col h4{margin-bottom:24px;}
@@ -474,9 +444,6 @@ body:has(#navtoggle:checked) .burger i:last-child{transform:translateY(-2.5px) r
 .footer-legal{display:flex;gap:22px;}
 .footer-legal a:hover{color:var(--accent);}
 
-/* =====================================================================
-   RESPONSIVE
-   ===================================================================== */
 @media (max-width:1024px){
   .section{padding:90px 0;}
   .hero-grid{grid-template-columns:1fr;justify-items:center;text-align:center;gap:28px;}
@@ -497,7 +464,7 @@ body:has(#navtoggle:checked) .burger i:last-child{transform:translateY(-2.5px) r
   :root{--pad:18px;}
   .section{padding:72px 0;}
 
-  /* mobile nav: links collapse into a dropdown panel */
+  
   .burger{display:flex;}
   .nav-cta{display:none;}
   .nav{position:relative;}
@@ -524,7 +491,6 @@ body:has(#navtoggle:checked) .burger i:last-child{transform:translateY(-2.5px) r
   .footer{padding:70px 0 28px;}
 }
 
-/* accessibility: honour reduced-motion preferences */
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;}
   html{scroll-behavior:auto;}
